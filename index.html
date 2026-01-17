@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>طلب جديد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="title">كلاسك </div>
+  <a href="index.html">الرئيسية </a>
+  <a href="order.html">كل الطلبات</a>
+  <a href="new.html">جديد </a>
+  <a href="search.html">بحث </a>
+
+</nav>
+
+<div class="container">
+  <h1> ➕ طلب جديد</h1>
+  <p>أدخل بيانات العميل</p>
+
+  <div class="form-grid">
+    <input id="invoice" placeholder="رقم الفاتورة">
+    <input id="name1" placeholder="اسم العميل">
+    <input id="phone" placeholder="رقم الجوال">
+    <input type="date" id="tailorDate">
+    <input type="date" id="deliveryDate">
+    <input id="total" placeholder="الإجمالي">
+    <textarea id="notes" placeholder="ملاحظات"></textarea>
+  </div>
+
+  <button class="btn1" onclick="addOrder()">💾 حفظ الطلب</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
